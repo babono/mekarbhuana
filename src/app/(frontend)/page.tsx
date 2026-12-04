@@ -14,8 +14,10 @@ import type { Media } from '@/payload-types'
 export const revalidate = 86400
 
 const STATS = [
-  { value: '27', label: 'Gamelan sets in our care' },
-  { value: '100+', label: 'Ensembles documented' },
+  // Labels are written in title case rather than styled with `capitalize`,
+  // which would also capitalise the small words ("In Our Care", "Of 154 In").
+  { value: '30', label: 'Gamelan Sets in Our Care' },
+  { value: '100+', label: 'Ensembles Documented' },
   { value: '2000', label: 'Founded' },
   { value: '#9', label: 'of 154 in Denpasar' },
 ]
@@ -129,7 +131,7 @@ export default async function HomePage() {
               <div className="font-display text-[clamp(23px,2.6vw,33px)] leading-none text-crimson">
                 {stat.value}
               </div>
-              <div className="mt-2 font-label text-[15px] leading-relaxed tracking-normal text-stone capitalize">
+              <div className="mt-2 font-label text-[15px] leading-relaxed tracking-normal text-stone">
                 {stat.label}
               </div>
             </div>
@@ -277,8 +279,8 @@ export default async function HomePage() {
               Collections
             </h2>
             <p className="m-0 max-w-[460px] font-body text-base leading-[1.8] font-normal text-pretty text-body">
-              We have more than 27 gamelan sets at Mekar Bhuana, with 22 at Mekar Bhuana in Bali and
-              five at Mekar Bhuana Aotearoa in New Zealand.
+              We have 30 gamelan sets at Mekar Bhuana, in Bali and at Mekar Bhuana Aotearoa in New
+              Zealand.
             </p>
           </div>
 
